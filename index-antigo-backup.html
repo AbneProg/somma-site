@@ -1,0 +1,1517 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="SOMMA Soluções — Construção, Manutenção e Limpeza. Microcimento, paredes decorativas, restauração de mármores, revestimentos e impermeabilização em Faro e toda a região do Algarve.">
+
+    <meta name="keywords"
+        content="microcimento Algarve, paredes decorativas Algarve, impermeabilização Algarve, restauração de mármores, construção Faro, remodelação Algarve">
+
+    <meta name="author" content="SOMMA Soluções">
+
+    <title>SOMMA Soluções | Construção, Manutenção e Limpeza</title>
+
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fff;
+        }
+
+
+        a {
+            text-decoration: none;
+        }
+
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+
+        /* =========================
+           CORES
+        ========================= */
+
+        :root {
+            --azul: #1e3a8a;
+            --azul-escuro: #14275f;
+            --cinza: #f5f5f5;
+            --cinza-texto: #666;
+            --branco: #fff;
+            --preto: #222;
+        }
+
+
+        /* =========================
+           HEADER
+        ========================= */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.97);
+            border-bottom: 1px solid #eee;
+        }
+
+
+        .header-container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 15px 25px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+
+        .logo {
+            color: var(--azul);
+            font-size: 26px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+
+        .logo span {
+            display: block;
+            color: #777;
+            font-size: 11px;
+            font-weight: 400;
+            letter-spacing: 1.5px;
+            margin-top: -4px;
+        }
+
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+
+        nav a {
+            color: #333;
+            font-size: 15px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+
+        nav a:hover {
+            color: var(--azul);
+        }
+
+
+        .menu-button {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+            min-height: 720px;
+
+            display: flex;
+            align-items: center;
+
+            background:
+                linear-gradient(
+                    rgba(0, 0, 0, 0.55),
+                    rgba(0, 0, 0, 0.55)
+                ),
+                url("images/hero.jpg");
+
+            background-size: cover;
+            background-position: center;
+        }
+
+
+        .hero-container {
+            max-width: 1200px;
+            width: 100%;
+            margin: auto;
+            padding: 80px 25px;
+        }
+
+
+        .hero-content {
+            max-width: 720px;
+            color: white;
+        }
+
+
+        .hero-label {
+            font-size: 15px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+
+        .hero h1 {
+            font-size: clamp(42px, 6vw, 72px);
+            line-height: 1.05;
+            margin-bottom: 25px;
+        }
+
+
+        .hero h1 span {
+            color: #dbe5ff;
+        }
+
+
+        .hero p {
+            font-size: 20px;
+            max-width: 650px;
+            margin-bottom: 35px;
+        }
+
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+
+        .btn {
+            display: inline-block;
+            padding: 15px 28px;
+            border-radius: 5px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+
+        .btn-primary {
+            background: var(--azul);
+            color: white;
+        }
+
+
+        .btn-primary:hover {
+            background: var(--azul-escuro);
+            transform: translateY(-2px);
+        }
+
+
+        .btn-outline {
+            border: 2px solid white;
+            color: white;
+        }
+
+
+        .btn-outline:hover {
+            background: white;
+            color: var(--azul);
+        }
+
+
+        /* =========================
+           SEÇÕES
+        ========================= */
+
+        section {
+            padding: 90px 25px;
+        }
+
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+
+        .section-header {
+            max-width: 750px;
+            margin-bottom: 50px;
+        }
+
+
+        .section-label {
+            color: var(--azul);
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+
+        h2 {
+            color: var(--preto);
+            font-size: clamp(32px, 4vw, 46px);
+            line-height: 1.15;
+            margin-bottom: 20px;
+        }
+
+
+        .section-header p {
+            color: var(--cinza-texto);
+            font-size: 17px;
+        }
+
+
+        /* =========================
+           INTRODUÇÃO
+        ========================= */
+
+        .intro {
+            background: white;
+        }
+
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+            align-items: center;
+        }
+
+
+        .intro-text p {
+            margin-bottom: 18px;
+            color: #555;
+            font-size: 17px;
+        }
+
+
+        .intro-highlight {
+            border-left: 4px solid var(--azul);
+            padding-left: 20px;
+            margin-top: 30px;
+            font-weight: bold;
+            color: var(--azul);
+        }
+
+
+        .intro-box {
+            background: var(--cinza);
+            padding: 45px;
+            border-radius: 8px;
+        }
+
+
+        .intro-box h3 {
+            color: var(--azul);
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+
+        .intro-box ul {
+            list-style: none;
+        }
+
+
+        .intro-box li {
+            padding: 10px 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+
+        .intro-box li:last-child {
+            border-bottom: none;
+        }
+
+
+        /* =========================
+           SERVIÇOS PRINCIPAIS
+        ========================= */
+
+        .specialties {
+            background: #f7f7f7;
+        }
+
+
+        .specialties-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+
+        .specialty-card {
+            min-height: 390px;
+            padding: 35px;
+            border-radius: 8px;
+            color: white;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+
+            background-size: cover;
+            background-position: center;
+
+            position: relative;
+            overflow: hidden;
+        }
+
+
+        .specialty-card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    transparent 20%,
+                    rgba(0, 0, 0, 0.8)
+                );
+        }
+
+
+        .specialty-content {
+            position: relative;
+            z-index: 2;
+        }
+
+
+        .specialty-content h3 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+
+        .specialty-content p {
+            color: #eee;
+        }
+
+
+        .microcimento {
+            background-image: url("images/microcimento.jpg");
+        }
+
+
+        .paredes {
+            background-image: url("images/paredes-decorativas.jpg");
+        }
+
+
+        .impermeabilizacao {
+            background-image: url("images/impermeabilizacao.jpg");
+        }
+
+
+        /* =========================
+           SERVIÇOS
+        ========================= */
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+        }
+
+
+        .service-group {
+            padding: 30px;
+            border: 1px solid #e5e5e5;
+            border-radius: 8px;
+        }
+
+
+        .service-group h3 {
+            color: var(--azul);
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+
+        .service-group ul {
+            list-style: none;
+        }
+
+
+        .service-group li {
+            padding: 9px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+
+        .service-group li:last-child {
+            border-bottom: none;
+        }
+
+
+        /* =========================
+           PORTFÓLIO
+        ========================= */
+
+        .portfolio {
+            background: var(--cinza);
+        }
+
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+
+        .portfolio-item {
+            height: 300px;
+            border-radius: 7px;
+            overflow: hidden;
+            background: #ddd;
+        }
+
+
+        .portfolio-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.4s;
+        }
+
+
+        .portfolio-item:hover img {
+            transform: scale(1.05);
+        }
+
+
+        /* =========================
+           SOBRE
+        ========================= */
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+        }
+
+
+        .about-text p {
+            margin-bottom: 20px;
+            color: #555;
+            font-size: 17px;
+        }
+
+
+        .experience-list {
+            list-style: none;
+        }
+
+
+        .experience-list li {
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           CONTACTO
+        ========================= */
+
+        .contact {
+            background: var(--azul);
+            color: white;
+        }
+
+
+        .contact h2 {
+            color: white;
+        }
+
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+
+
+        .contact-info p {
+            margin-bottom: 18px;
+            font-size: 17px;
+        }
+
+
+        .contact-info strong {
+            display: block;
+            margin-bottom: 3px;
+        }
+
+
+        .contact-form {
+            background: white;
+            padding: 35px;
+            border-radius: 8px;
+        }
+
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 14px;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: inherit;
+            font-size: 15px;
+        }
+
+
+        .contact-form textarea {
+            min-height: 140px;
+            resize: vertical;
+        }
+
+
+        .contact-form button {
+            width: 100%;
+            border: none;
+            cursor: pointer;
+        }
+
+
+        /* =========================
+           REDES SOCIAIS
+        ========================= */
+
+        .social-links {
+            margin-top: 30px;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+
+        .social-links a {
+            color: white;
+            border: 1px solid rgba(255,255,255,0.5);
+            padding: 10px 18px;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+
+
+        .social-links a:hover {
+            background: white;
+            color: var(--azul);
+        }
+
+
+        /* =========================
+           WHATSAPP FLUTUANTE
+        ========================= */
+
+        .whatsapp {
+            position: fixed;
+            right: 25px;
+            bottom: 25px;
+            z-index: 2000;
+
+            background: #25D366;
+            color: white;
+
+            padding: 15px 20px;
+            border-radius: 50px;
+
+            font-weight: bold;
+
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+
+            transition: 0.3s;
+        }
+
+
+        .whatsapp:hover {
+            transform: translateY(-3px);
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            background: #111827;
+            color: white;
+            padding: 35px 25px;
+            text-align: center;
+        }
+
+
+        footer p {
+            margin: 5px 0;
+            color: #ccc;
+        }
+
+
+        /* =========================
+           RESPONSIVO
+        ========================= */
+
+        @media (max-width: 850px) {
+
+            nav {
+                display: none;
+            }
+
+
+            .menu-button {
+                display: block;
+            }
+
+
+            nav.active {
+                display: block;
+                position: absolute;
+                top: 70px;
+                left: 0;
+                right: 0;
+                background: white;
+                padding: 20px;
+                border-bottom: 1px solid #ddd;
+            }
+
+
+            nav.active ul {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+
+            .intro-grid,
+            .about-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+
+            .specialties-grid {
+                grid-template-columns: 1fr;
+            }
+
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+
+            .portfolio-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+
+            .hero {
+                min-height: 650px;
+            }
+
+        }
+
+
+        @media (max-width: 550px) {
+
+            section {
+                padding: 65px 20px;
+            }
+
+
+            .header-container {
+                padding: 13px 20px;
+            }
+
+
+            .hero-container {
+                padding: 60px 20px;
+            }
+
+
+            .hero p {
+                font-size: 17px;
+            }
+
+
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+
+
+            .portfolio-item {
+                height: 260px;
+            }
+
+
+            .whatsapp {
+                right: 15px;
+                bottom: 15px;
+                padding: 13px 17px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+
+    <div class="header-container">
+
+        <a href="#" class="logo">
+            SOMMA
+            <span>SOLUÇÕES</span>
+        </a>
+
+
+        <button class="menu-button" onclick="toggleMenu()">
+            ☰
+        </button>
+
+
+        <nav id="navigation">
+
+            <ul>
+
+                <li>
+                    <a href="#sobre">Sobre</a>
+                </li>
+
+                <li>
+                    <a href="#especialidades">Especialidades</a>
+                </li>
+
+                <li>
+                    <a href="#servicos">Serviços</a>
+                </li>
+
+                <li>
+                    <a href="#portfolio">Trabalhos</a>
+                </li>
+
+                <li>
+                    <a href="#contato">Contacto</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero">
+
+    <div class="hero-container">
+
+        <div class="hero-content">
+
+            <div class="hero-label">
+                SOMMA Soluções
+            </div>
+
+
+            <h1>
+                Transformamos espaços.
+                <span>Protegemos estruturas.</span>
+            </h1>
+
+
+            <p>
+                Construção, acabamentos, decoração, impermeabilização
+                e limpeza com atenção ao detalhe e compromisso com a qualidade.
+            </p>
+
+
+            <div class="hero-buttons">
+
+                <a
+                    href="https://wa.me/351960123645"
+                    class="btn btn-primary"
+                    target="_blank">
+                    Falar pelo WhatsApp
+                </a>
+
+
+                <a
+                    href="#portfolio"
+                    class="btn btn-outline">
+                    Ver trabalhos
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     INTRODUÇÃO
+========================= -->
+
+<section class="intro">
+
+    <div class="container intro-grid">
+
+
+        <div class="intro-text">
+
+            <div class="section-label">
+                SOMMA Soluções
+            </div>
+
+
+            <h2>
+                Soluções profissionais para transformar e conservar espaços.
+            </h2>
+
+
+            <p>
+                A SOMMA Soluções reúne experiência em construção,
+                remodelação, acabamentos, decoração, impermeabilização
+                e conservação de ambientes.
+            </p>
+
+
+            <p>
+                Trabalhamos com diferentes tipos de projetos,
+                desde intervenções específicas até trabalhos de
+                remodelação e recuperação.
+            </p>
+
+
+            <div class="intro-highlight">
+                Microcimento · Paredes Decorativas · Impermeabilização
+            </div>
+
+        </div>
+
+
+        <div class="intro-box">
+
+            <h3>
+                Onde atuamos
+            </h3>
+
+
+            <ul>
+
+                <li>
+                    Faro e toda a região do Algarve
+                </li>
+
+                <li>
+                    Projetos residenciais e comerciais
+                </li>
+
+                <li>
+                    Remodelações e intervenções específicas
+                </li>
+
+                <li>
+                    Soluções de acabamento e proteção
+                </li>
+
+            </ul>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     ESPECIALIDADES
+========================= -->
+
+<section id="especialidades" class="specialties">
+
+    <div class="container">
+
+
+        <div class="section-header">
+
+            <div class="section-label">
+                Principais especialidades
+            </div>
+
+
+            <h2>
+                Trabalhos que fazem a diferença.
+            </h2>
+
+
+            <p>
+                Algumas das nossas principais áreas de atuação,
+                com especial atenção à qualidade do acabamento e
+                à durabilidade das soluções.
+            </p>
+
+        </div>
+
+
+        <div class="specialties-grid">
+
+
+            <article class="specialty-card microcimento">
+
+                <div class="specialty-content">
+
+                    <h3>
+                        Microcimento
+                    </h3>
+
+                    <p>
+                        Acabamentos contemporâneos para paredes,
+                        pavimentos, casas de banho e outros espaços.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="specialty-card paredes">
+
+                <div class="specialty-content">
+
+                    <h3>
+                        Paredes Decorativas
+                    </h3>
+
+                    <p>
+                        Soluções decorativas para transformar
+                        ambientes e criar superfícies diferenciadas.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="specialty-card impermeabilizacao">
+
+                <div class="specialty-content">
+
+                    <h3>
+                        Impermeabilização
+                    </h3>
+
+                    <p>
+                        Soluções para piscinas, reservatórios,
+                        coberturas, terraços e estruturas de contenção de água.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     SERVIÇOS
+========================= -->
+
+<section id="servicos">
+
+    <div class="container">
+
+
+        <div class="section-header">
+
+            <div class="section-label">
+                Serviços
+            </div>
+
+
+            <h2>
+                Um conjunto de soluções para o seu projeto.
+            </h2>
+
+
+            <p>
+                Conheça algumas das áreas em que a SOMMA Soluções
+                pode ajudar.
+            </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+
+            <div class="service-group">
+
+                <h3>
+                    Construção e Remodelação
+                </h3>
+
+
+                <ul>
+
+                    <li>Alvenaria</li>
+
+                    <li>Ladrilhos e revestimentos</li>
+
+                    <li>Pladur (Drywall)</li>
+
+                    <li>Remodelação de casas de banho</li>
+
+                    <li>Pintura</li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="service-group">
+
+                <h3>
+                    Acabamentos e Decoração
+                </h3>
+
+
+                <ul>
+
+                    <li>Microcimento</li>
+
+                    <li>Paredes decorativas</li>
+
+                    <li>Papel de parede</li>
+
+                    <li>Revestimentos decorativos</li>
+
+                    <li>Restauração de mármores</li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="service-group">
+
+                <h3>
+                    Impermeabilização
+                </h3>
+
+
+                <ul>
+
+                    <li>Impermeabilização de reservatórios e piscinas</li>
+
+                    <li>Impermeabilização de estruturas de contenção de água</li>
+
+                    <li>Impermeabilização de coberturas planas</li>
+
+                    <li>Impermeabilização de terraços e lajes exteriores</li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="service-group">
+
+                <h3>
+                    Limpeza e Conservação
+                </h3>
+
+
+                <ul>
+
+                    <li>Limpeza e conservação de ambientes</li>
+
+                </ul>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PORTFÓLIO
+========================= -->
+
+<section id="portfolio" class="portfolio">
+
+    <div class="container">
+
+
+        <div class="section-header">
+
+            <div class="section-label">
+                Portfólio
+            </div>
+
+
+            <h2>
+                Alguns dos nossos trabalhos.
+            </h2>
+
+
+            <p>
+                Cada projeto conta uma história. Aqui poderá
+                conhecer alguns dos trabalhos realizados pela SOMMA Soluções.
+            </p>
+
+        </div>
+
+
+        <div class="portfolio-grid">
+
+
+            <div class="portfolio-item">
+                <img
+                    src="images/trabalho-01.jpg"
+                    alt="Trabalho de microcimento realizado pela SOMMA Soluções">
+            </div>
+
+
+            <div class="portfolio-item">
+                <img
+                    src="images/trabalho-02.jpg"
+                    alt="Parede decorativa realizada pela SOMMA Soluções">
+            </div>
+
+
+            <div class="portfolio-item">
+                <img
+                    src="images/trabalho-03.jpg"
+                    alt="Trabalho de impermeabilização realizado pela SOMMA Soluções">
+            </div>
+
+
+            <div class="portfolio-item">
+                <img
+                    src="images/trabalho-04.jpg"
+                    alt="Revestimento realizado pela SOMMA Soluções">
+            </div>
+
+
+            <div class="portfolio-item">
+                <img
+                    src="images/trabalho-05.jpg"
+                    alt="Restauração de mármore realizada pela SOMMA Soluções">
+            </div>
+
+
+            <div class="portfolio-item">
+                <img
+                    src="images/trabalho-06.jpg"
+                    alt="Trabalho de remodelação realizado pela SOMMA Soluções">
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     SOBRE
+========================= -->
+
+<section id="sobre">
+
+    <div class="container about-grid">
+
+
+        <div class="about-text">
+
+            <div class="section-label">
+                Sobre a SOMMA
+            </div>
+
+
+            <h2>
+                Experiência, dedicação e atenção aos detalhes.
+            </h2>
+
+
+            <p>
+                A SOMMA Soluções nasceu da experiência profissional
+                acumulada em Portugal e no Brasil, com mais de uma
+                década de atuação em diferentes áreas da construção,
+                remodelação, acabamentos e conservação.
+            </p>
+
+
+            <p>
+                Procuramos oferecer soluções adequadas a cada projeto,
+                valorizando a qualidade do trabalho, a organização,
+                a segurança e o cuidado com os detalhes.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <ul class="experience-list">
+
+                <li>
+                    Mais de 10 anos de experiência profissional
+                </li>
+
+                <li>
+                    Experiência em projetos residenciais e comerciais
+                </li>
+
+                <li>
+                    Construção, remodelação e acabamentos
+                </li>
+
+                <li>
+                    Soluções especializadas de impermeabilização
+                </li>
+
+                <li>
+                    Faro e toda a região do Algarve
+                </li>
+
+            </ul>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CONTACTO
+========================= -->
+
+<section id="contato" class="contact">
+
+    <div class="container contact-grid">
+
+
+        <div>
+
+            <div class="section-label">
+                Contacto
+            </div>
+
+
+            <h2>
+                Vamos conversar sobre o seu projeto?
+            </h2>
+
+
+            <div class="contact-info">
+
+                <p>
+                    <strong>Telefone / WhatsApp</strong>
+                    +351 960 123 645
+                </p>
+
+
+                <p>
+                    <strong>Área de atuação</strong>
+                    Faro e toda a região do Algarve
+                </p>
+
+
+                <p>
+                    Entre em contacto para apresentar o seu projeto,
+                    esclarecer dúvidas ou solicitar informações.
+                </p>
+
+            </div>
+
+
+            <div class="social-links">
+
+                <a
+                    href="#"
+                    target="_blank">
+                    Instagram
+                </a>
+
+
+                <a
+                    href="#"
+                    target="_blank">
+                    Facebook
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="contact-form">
+
+            <form
+                action="mailto:SEUEMAIL@SEUDOMINIO.COM"
+                method="post"
+                enctype="text/plain">
+
+
+                <input
+                    type="text"
+                    name="nome"
+                    placeholder="Nome"
+                    required>
+
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="E-mail"
+                    required>
+
+
+                <input
+                    type="tel"
+                    name="telefone"
+                    placeholder="Telefone / WhatsApp">
+
+
+                <textarea
+                    name="mensagem"
+                    placeholder="Conte-nos brevemente sobre o seu projeto..."
+                    required></textarea>
+
+
+                <button
+                    type="submit"
+                    class="btn btn-primary">
+                    Enviar mensagem
+                </button>
+
+
+            </form>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <p>
+        © 2026 SOMMA Soluções — Todos os direitos reservados.
+    </p>
+
+
+    <p>
+        Construção, Manutenção e Limpeza | Faro – Algarve
+    </p>
+
+</footer>
+
+
+<!-- =========================
+     WHATSAPP
+========================= -->
+
+<a
+    href="https://wa.me/351960123645"
+    class="whatsapp"
+    target="_blank"
+    aria-label="Contactar a SOMMA Soluções pelo WhatsApp">
+
+    WhatsApp
+
+</a>
+
+
+<script>
+
+    function toggleMenu() {
+
+        const navigation =
+            document.getElementById("navigation");
+
+        navigation.classList.toggle("active");
+
+    }
+
+
+    document.querySelectorAll("nav a").forEach(link => {
+
+        link.addEventListener("click", () => {
+
+        document
+                .getElementById("navigation")
+                .classList.remove("active");
+
+        });
+
+    });
+
+</script>
+
+
+</body>
+
+</html>
