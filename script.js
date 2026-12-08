@@ -244,7 +244,7 @@ document.addEventListener("DOMContentLoaded", () => {
             /* ---------- Hero ---------- */
 
             "hero.eyebrow":
-                "MICROCIMENTO · PAPEL DE PAREDE · IMPERMEABILIZAÇÃO",
+                "REMODELAÇÕES · MANUTENÇÃO · BRICOLAGE · LIMPEZA",
 
             "hero.title":
                 "SOMMA Soluções",
