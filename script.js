@@ -2120,40 +2120,12 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
 
-    /* =====================================================
-       12. RECUPERAR IDIOMA GUARDADO
-    ===================================================== */
+/* =====================================================
+     12. RECUPERAR IDIOMA GUARDADO
+  ===================================================== */
 
-    let savedLanguage = "pt";
-
-    try {
-
-        const storedLanguage =
-            localStorage.getItem(
-                "somma-language"
-            );
-
-        if (
-            storedLanguage &&
-            translations[storedLanguage]
-        ) {
-
-            savedLanguage = storedLanguage;
-
-        }
-
-    } catch (error) {
-
-        console.warn(
-            "Não foi possível recuperar o idioma.",
-            error
-        );
-
-    }
-
-
-    applyLanguage(savedLanguage);
-
+  // Força Português (PT-PT) enquanto os outros idiomas estão ocultos
+  applyLanguage("pt");
 
     /* =====================================================
        13. FORMULÁRIO DE CONTACTO
