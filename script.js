@@ -231,6 +231,59 @@ document.addEventListener("DOMContentLoaded", () => {
 
         pt: {
 
+            /* ---------- Especialidades em destaque (7 serviços) ---------- */
+            "solutions.kicker": "Especialidades & Acabamentos",
+            "solutions.title": "Os nossos principais serviços em Faro e no Algarve",
+            "solutions.description": "Execução especializada em microcimento, papel de parede, bricolage, pinturas, ladrilhos, mármores e impermeabilização.",
+            "solutions.more": "Pedir orçamento →",
+
+            "solutions.microcement.title": "Microcimento",
+            "solutions.microcement.text": "Aplicação de microcimento para interiores e exteriores, com acabamento contínuo e contemporâneo. Em parceria com Colorifício Veneziano, com garantia de 10 anos.",
+
+            "solutions.wallpaper.title": "Papel de Parede",
+            "solutions.wallpaper.text": "Aplicação profissional de papel de parede para criar ambientes elegantes, personalizados e com remates limpos.",
+
+            "solutions.handyman.title": "Bricolage",
+            "solutions.handyman.text": "Montagem de móveis, acessórios e ferragens, pequenas reparações domésticas e apoio prático na conservação do imóvel.",
+
+            "solutions.painting.title": "Pinturas",
+            "solutions.painting.text": "Pinturas interiores e exteriores com preparação cuidada das superfícies e atenção rigorosa ao acabamento final.",
+
+            "solutions.tiles.title": "Ladrilhos",
+            "solutions.tiles.text": "Assentamento de ladrilhos em pavimentos e paredes, com foco no nivelamento, alinhamento e durabilidade.",
+
+            "solutions.marble.title": "Mármores",
+            "solutions.marble.text": "Instalações, restaurações e polimentos em mármore para recuperar o brilho, a uniformidade e a valorização das superfícies.",
+
+            "solutions.waterproofing.title": "Impermeabilização",
+            "solutions.waterproofing.text": "Proteção eficaz de lajes, coberturas, terraços, piscinas, reservatórios e estruturas de contenção de água.",
+
+            /* ---------- Apoio técnico & obra civil (3 blocos) ---------- */
+            "services.kicker": "Apoio Técnico & Obra Civil",
+            "services.title": "Soluções complementares para acompanhar a sua obra",
+            "services.description": "Trabalhos estruturais, instalações técnicas e conservação agrupados de forma prática para quem procura uma solução completa.",
+
+            "services.masonry.title": "Preparação, Alvenaria & Acabamentos",
+            "services.masonry.intro": "Base técnica para regularizar, isolar e preparar superfícies antes ou durante a remodelação.",
+            "services.masonry.bricklayer": "Pedreiro e acabamentos (alvenarias, reparações e remates)",
+            "services.masonry.render": "Reboco e regularização de paredes",
+            "services.masonry.screed": "Betonilhas e regularização de pavimentos",
+            "services.masonry.plaster": "Estuque projetado em paredes e tetos",
+            "services.masonry.pladur": "Pladur (paredes, divisórias e tetos)",
+            "services.masonry.capoto": "Capoto (isolamento e revestimento exterior)",
+
+            "services.installations.title": "Canalização & Eletricidade",
+            "services.installations.intro": "Instalações e manutenções essenciais para o funcionamento seguro de habitações e espaços comerciais.",
+            "services.installations.plumbing": "Canalização: redes de água, esgotos, fugas e loiças sanitárias",
+            "services.installations.electrical": "Eletricidade: pontos de luz, tomadas, iluminação e sancas",
+            "services.installations.support": "Apoio técnico e substituição de componentes em remodelações",
+
+            "services.cleaning.title": "Limpeza & Conservação de Ambientes",
+            "services.cleaning.intro": "Cuidado final e manutenção contínua para entregar e conservar espaços prontos a utilizar.",
+            "services.cleaning.postwork": "Limpeza pós-obra e remoção de resíduos de construção",
+            "services.cleaning.deep": "Limpeza profunda e preparação de espaços para entrega",
+            "services.cleaning.care": "Conservação contínua de imóveis e espaços comerciais",
+
             /* ---------- Navegação ---------- */
 
             "nav.home": "Início",
@@ -2120,12 +2173,12 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
 
-/* =====================================================
-     12. RECUPERAR IDIOMA GUARDADO
-  ===================================================== */
+    /* =====================================================
+         12. RECUPERAR IDIOMA GUARDADO
+      ===================================================== */
 
-  // Força Português (PT-PT) enquanto os outros idiomas estão ocultos
-  applyLanguage("pt");
+    // Força Português (PT-PT) enquanto os outros idiomas estão ocultos
+    applyLanguage("pt");
 
     /* =====================================================
        13. FORMULÁRIO DE CONTACTO
@@ -2271,9 +2324,9 @@ document.addEventListener("DOMContentLoaded", () => {
         menuToggle.setAttribute(
             "aria-expanded",
             mainNavigation &&
-            mainNavigation.classList.contains(
-                "is-open"
-            )
+                mainNavigation.classList.contains(
+                    "is-open"
+                )
                 ? "true"
                 : "false"
         );
@@ -2290,9 +2343,9 @@ document.addEventListener("DOMContentLoaded", () => {
         languageButton.setAttribute(
             "aria-expanded",
             languageSelector &&
-            languageSelector.classList.contains(
-                "is-open"
-            )
+                languageSelector.classList.contains(
+                    "is-open"
+                )
                 ? "true"
                 : "false"
         );
